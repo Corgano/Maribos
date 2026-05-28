@@ -1,0 +1,38 @@
+Materials[2] =
+{
+    Materials[0] = MaterialInstanceConstant'models/pet/demo/bellram/materials/mi_bellram_body.MI_Bellram_Body'
+    Materials[1] = MaterialInstanceConstant'models/pet/demo/bellram/materials/mi_bellram_body_outline.MI_Bellram_Body_Outline'
+}
+SourceModels[0] = {}
+StaticMaterials[2] =
+{
+    StaticMaterials[0] =
+    {
+        MaterialInterface = MaterialInstanceConstant'models/pet/demo/bellram/materials/mi_bellram_body.MI_Bellram_Body'
+        MaterialSlotName = Ml_Bellram_Body
+        UVChannelData =
+        {
+            bInitialized = true
+            bOverrideDensities = false
+            LocalUVDensities[5] = { 695.838, 696.418, 330.656, 1278.19, 0 }
+        }
+    }
+    StaticMaterials[1] =
+    {
+        MaterialInterface = MaterialInstanceConstant'models/pet/demo/bellram/materials/mi_bellram_body_outline.MI_Bellram_Body_Outline'
+        MaterialSlotName = Ml_Bellram_Body_Outline
+        UVChannelData =
+        {
+            bInitialized = true
+            bOverrideDensities = false
+            LocalUVDensities[5] = { 0, 0, 0, 0, 0 }
+        }
+    }
+}
+Sockets[0] = {}
+ExtendedBounds =
+{
+    Origin = { X=0, Y=8.17915, Z=89.835 }
+    BoxExtent = { X=73.0933, Y=118.344, Z=89.2106 }
+    SphereRadius = 139.451
+}
